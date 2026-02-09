@@ -1,0 +1,24 @@
+.materials-page {
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.materials-page h2 {
+  margin-bottom: 1rem;
+}
+
+.materials-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.materials-table th,
+.materials-table td {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.materials-table tr:nth-child(even) {
+  background: #f9f9f9;
+}

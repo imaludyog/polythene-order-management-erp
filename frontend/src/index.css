@@ -1,0 +1,14 @@
+/*@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";*/
+
+@import "tailwindcss";
+
+/* Optional: Font smoothing and base font */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f1f5f9; /* Tailwind's slate-100 */
+  color: #1e293b; /* Tailwind's slate-800 */
+  margin: 0;
+}
